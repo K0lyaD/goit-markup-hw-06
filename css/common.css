@@ -42,10 +42,22 @@ address {
 
 img {
   display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 .section {
-  padding: 120px 0;
+  padding: 96px 0;
+}
+
+@media only screen and (min-width: 1158px) {
+  .section {
+    padding: 120px 0;
+  }
+}
+
+.hide {
+  display: none;
 }
 
 /* Logotype */
@@ -78,8 +90,6 @@ img {
   margin: -1px;
 }
 
-
-
 /* Base styles */
 
 .section-title {
@@ -96,7 +106,26 @@ img {
 }
 
 .container {
-  max-width: 1158px;
-  padding: 0 15px;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 375px;
   margin: 0 auto;
+  padding: 0 16px;
+
+  /* outline: 2px solid red;
+  outline-offset: -2px; */
+}
+
+@media screen and (min-width: 768px) {
+  .container {
+    max-width: 768px;
+    padding: 0 16px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .container {
+    max-width: 1158px;
+    padding: 0 15px;
+  }
 }

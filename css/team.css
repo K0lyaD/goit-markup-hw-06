@@ -8,11 +8,15 @@
 
 .team-list {
   display: flex;
-  gap: 24px;
+  align-items: center;
+  flex-direction: column;
+
+  gap: 72px;
 }
 
 .team-item {
-  width: calc((100% - 24px * 3) / 4);
+  width: 264px;
+  max-width: 100%;
   border-radius: 0 0 4px 4px;
   box-shadow:
     0 2px 1px 0 rgba(46, 47, 66, 0.08),
@@ -22,6 +26,9 @@
 }
 
 .team-avatar {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .team-name {
@@ -59,4 +66,23 @@
 .list-socials-icons .socials-icons:hover,
 .list-socials-icons .socials-icons:focus {
   background-color: #404bbf;
+}
+
+@media only screen and (min-width: 768px) {
+  .team-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 64px 24px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .team-list {
+    justify-content: flex-start;
+  }
+
+  .team-item {
+    flex-basis: calc((100% - 72px) / 4);
+  }
 }
