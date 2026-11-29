@@ -119,7 +119,6 @@
   background-color: #31d0aa;
 }
 
-/* Mobile */
 @media screen and (max-width: 767px) {
   .footer-logo {
     display: block;
@@ -131,9 +130,12 @@
   .footer-right .footer-mid-text {
     text-align: center;
   }
+
+  .footer .list-socials-icons {
+    justify-content: center;
+  }
 }
 
-/* Tablet */
 @media screen and (min-width: 768px) {
   .footer .container {
     box-sizing: border-box;
@@ -176,7 +178,6 @@
   }
 }
 
-/* Desktop */
 @media screen and (min-width: 1158px) {
   .footer {
     padding: 100px 0;
