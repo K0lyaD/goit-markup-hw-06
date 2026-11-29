@@ -1,4 +1,4 @@
-/* Header */
+
 .header {
   border-bottom: 1px solid #e7e9fc;
 }
@@ -6,16 +6,15 @@
 .header .container {
   display: flex;
   align-items: center;
-  min-height: 72px;
   gap: 24px;
 }
 
 .header-logo {
   flex-shrink: 0;
+  padding: 16px 0;
   color: #2e2f42;
 }
 
-/* Mobile */
 .mobile-menu-btn {
   display: inline-flex;
   align-items: center;
@@ -39,11 +38,14 @@
   display: none;
 }
 
-/* Tablet */
 @media screen and (min-width: 768px) {
   .header .container {
     min-height: 72px;
     gap: 24px;
+  }
+
+  .header-logo {
+    padding: 0;
   }
 
   .mobile-menu-btn {
@@ -53,7 +55,7 @@
   .main-nav {
     display: block;
     flex-shrink: 0;
-    margin: 0;
+    margin-left: 96px;
   }
 
   .main-nav-list {
@@ -120,7 +122,6 @@
   }
 }
 
-/* Desktop */
 @media screen and (min-width: 1158px) {
   .header .container {
     gap: 40px;

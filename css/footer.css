@@ -38,7 +38,7 @@
 .footer .list-socials-icons {
   display: flex;
   gap: 16px;
-  margin-top: 16px;
+  margin-top: 0;
 }
 
 .footer .list-socials-icons .socials-icons:hover,
@@ -49,10 +49,6 @@
 .footer-right {
   width: 100%;
   max-width: 453px;
-}
-
-.footer-right .footer-mid-text {
-  margin-bottom: 16px;
 }
 
 .footer-form {
@@ -100,11 +96,14 @@
   justify-content: center;
   align-self: center;
   gap: 16px;
-  min-width: 165px;
-  height: 40px;
+
   box-sizing: border-box;
+  width: 165px;
+  height: 40px;
   padding: 8px 24px;
+  border: none;
   border-radius: 4px;
+
   background-color: #4d5ae5;
   color: #fff;
   font-weight: 500;
@@ -120,7 +119,8 @@
   background-color: #31d0aa;
 }
 
-@media screen and (max-width: 767.98px) {
+/* Mobile */
+@media screen and (max-width: 767px) {
   .footer-logo {
     display: block;
     width: fit-content;
@@ -133,8 +133,13 @@
   }
 }
 
+/* Tablet */
 @media screen and (min-width: 768px) {
   .footer .container {
+    box-sizing: border-box;
+    max-width: 768px;
+    padding: 0 108px;
+
     flex-direction: row;
     flex-wrap: wrap;
     align-items: baseline;
@@ -166,13 +171,21 @@
   }
 
   .footer-form-btn {
-    flex: 0 0 131px;
+    flex: 0 0 165px;
     align-self: auto;
   }
 }
 
+/* Desktop */
 @media screen and (min-width: 1158px) {
+  .footer {
+    padding: 100px 0;
+  }
+
   .footer .container {
+    max-width: 1158px;
+    padding: 0 15px;
+
     flex-wrap: nowrap;
     align-items: baseline;
     gap: 0;

@@ -6,7 +6,6 @@
 
 .features-list {
   display: flex;
-  align-items: center;
   justify-content: center;
   flex-direction: column;
   flex-wrap: wrap;
@@ -14,9 +13,8 @@
 }
 
 .features-item {
-  max-width: 288px;
-
-  /* width: calc((100% - 24px * 3) / 4); */
+  width: 100%;
+  max-width: none;
 }
 
 .features-item-top {
